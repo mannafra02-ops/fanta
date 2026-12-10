@@ -1,10 +1,10 @@
 {
   "schema": 3,
-  "updatedAt": "2026-12-08T23:30:05.129Z",
+  "updatedAt": "2026-12-10T02:56:20.744Z",
   "source": "https://www.fantacalcio.it/quotazioni-fantacalcio",
   "sourceLabel": "Fantacalcio.it · ruoli Classic, quotazioni, FVM, titolarità e indisponibili",
   "probabilitySource": "https://www.fantacalcio.it/probabili-formazioni-serie-a",
-  "probabilityUpdatedAt": "2026-12-08T23:30:05.129Z",
+  "probabilityUpdatedAt": "2026-12-10T02:56:20.744Z",
   "probabilityMatchday": 15,
   "probabilityMatches": [
     {
@@ -13,7 +13,7 @@
       "homeCode": "ATA",
       "awayCode": "GEN",
       "dateLabel": "lunedì 14 dicembre, 18:30",
-      "officialUpdatedLabel": "08/12/2026 - 10:45"
+      "officialUpdatedLabel": "09/12/2026 - 16:41"
     },
     {
       "matchId": "18096",
@@ -21,7 +21,7 @@
       "homeCode": "CAG",
       "awayCode": "VEN",
       "dateLabel": "sabato 12 dicembre, 15:00",
-      "officialUpdatedLabel": "08/12/2026 - 10:46"
+      "officialUpdatedLabel": "09/12/2026 - 16:57"
     },
     {
       "matchId": "18097",
@@ -29,7 +29,7 @@
       "homeCode": "COM",
       "awayCode": "BOL",
       "dateLabel": "sabato 12 dicembre, 20:45",
-      "officialUpdatedLabel": "08/12/2026 - 10:45"
+      "officialUpdatedLabel": "09/12/2026 - 17:38"
     },
     {
       "matchId": "18098",
@@ -37,7 +37,7 @@
       "homeCode": "INT",
       "awayCode": "TOR",
       "dateLabel": "domenica 13 dicembre, 15:00",
-      "officialUpdatedLabel": "08/12/2026 - 10:45"
+      "officialUpdatedLabel": "10/12/2026 - 00:03"
     },
     {
       "matchId": "18099",
@@ -45,7 +45,7 @@
       "homeCode": "JUV",
       "awayCode": "MON",
       "dateLabel": "lunedì 14 dicembre, 20:45",
-      "officialUpdatedLabel": "08/12/2026 - 10:45"
+      "officialUpdatedLabel": "09/12/2026 - 16:19"
     },
     {
       "matchId": "18100",
@@ -53,7 +53,7 @@
       "homeCode": "LAZ",
       "awayCode": "ROM",
       "dateLabel": "domenica 13 dicembre, 12:30",
-      "officialUpdatedLabel": "08/12/2026 - 10:44"
+      "officialUpdatedLabel": "09/12/2026 - 18:21"
     },
     {
       "matchId": "18101",
@@ -61,7 +61,7 @@
       "homeCode": "LEC",
       "awayCode": "SAS",
       "dateLabel": "sabato 12 dicembre, 18:00",
-      "officialUpdatedLabel": "08/12/2026 - 10:46"
+      "officialUpdatedLabel": "09/12/2026 - 18:21"
     },
     {
       "matchId": "18102",
@@ -69,7 +69,7 @@
       "homeCode": "NAP",
       "awayCode": "MIL",
       "dateLabel": "domenica 13 dicembre, 20:45",
-      "officialUpdatedLabel": "08/12/2026 - 10:46"
+      "officialUpdatedLabel": "09/12/2026 - 16:19"
     },
     {
       "matchId": "18103",
@@ -77,7 +77,7 @@
       "homeCode": "PAR",
       "awayCode": "FIO",
       "dateLabel": "domenica 13 dicembre, 18:00",
-      "officialUpdatedLabel": "08/12/2026 - 10:46"
+      "officialUpdatedLabel": "09/12/2026 - 17:17"
     },
     {
       "matchId": "18104",
@@ -85,15 +85,15 @@
       "homeCode": "UDI",
       "awayCode": "FRO",
       "dateLabel": "venerdì 11 dicembre, 20:45",
-      "officialUpdatedLabel": "08/12/2026 - 10:46"
+      "officialUpdatedLabel": "09/12/2026 - 17:07"
     }
   ],
-  "probabilityPlayerCount": 455,
+  "probabilityPlayerCount": 457,
   "injurySource": "https://www.fantacalcio.it/infortunati-serie-a",
   "suspensionSource": "https://www.fantacalcio.it/serie-a/squalificati",
-  "availabilityUpdatedAt": "2026-12-08T10:52:39.160Z",
-  "injuredCount": 65,
-  "suspendedCount": 7,
+  "availabilityUpdatedAt": "2026-12-10T02:56:20.744Z",
+  "injuredCount": 63,
+  "suspendedCount": 5,
   "activeCount": 607,
   "totalCount": 607,
   "players": [
@@ -129,7 +129,7 @@
       "sourceOrder": 2,
       "slot": 1,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 80,
+      "startingProbability": 85,
       "probabilityMatchId": "18098",
       "probabilityMatchHash": "INT-TOR",
       "unavailability": null,
@@ -169,7 +169,7 @@
       "sourceOrder": 5,
       "slot": 3,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 80,
+      "startingProbability": 75,
       "probabilityMatchId": "18097",
       "probabilityMatchHash": "COM-BOL",
       "unavailability": null,
@@ -229,13 +229,13 @@
       "sourceOrder": 1,
       "slot": 6,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
-      "probabilityMatchId": "18098",
-      "probabilityMatchHash": "INT-TOR",
-      "unavailability": null,
-      "unavailabilityNote": null,
-      "unavailabilityMatchday": null,
-      "unavailabilityMatchHash": null
+      "startingProbability": null,
+      "probabilityMatchId": null,
+      "probabilityMatchHash": null,
+      "unavailability": "injured",
+      "unavailabilityNote": "Il francese KO il 9 dicembre in Champions League per un problema muscolare al flessore che andrà valutato. Verso il forfait intanto per domenica in campionato contro il Torino.",
+      "unavailabilityMatchday": 15,
+      "unavailabilityMatchHash": "INT-TOR"
     },
     {
       "officialId": "6397",
@@ -409,7 +409,7 @@
       "sourceOrder": 23,
       "slot": 15,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 80,
+      "startingProbability": 90,
       "probabilityMatchId": "18097",
       "probabilityMatchHash": "COM-BOL",
       "unavailability": null,
@@ -429,7 +429,7 @@
       "sourceOrder": 6,
       "slot": 16,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 85,
+      "startingProbability": 90,
       "probabilityMatchId": "18097",
       "probabilityMatchHash": "COM-BOL",
       "unavailability": null,
@@ -569,7 +569,7 @@
       "sourceOrder": 53,
       "slot": 23,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 80,
+      "startingProbability": 75,
       "probabilityMatchId": "18097",
       "probabilityMatchHash": "COM-BOL",
       "unavailability": null,
@@ -749,7 +749,7 @@
       "sourceOrder": 8,
       "slot": 32,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 80,
       "probabilityMatchId": "18098",
       "probabilityMatchHash": "INT-TOR",
       "unavailability": null,
@@ -1129,7 +1129,7 @@
       "sourceOrder": 159,
       "slot": 51,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 70,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
@@ -1169,13 +1169,13 @@
       "sourceOrder": 283,
       "slot": 53,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": null,
-      "probabilityMatchId": null,
-      "probabilityMatchHash": null,
-      "unavailability": "injured",
-      "unavailabilityNote": "l'ala offensiva azzurra KO il 18 ottobre a Venezia, vittima di una lesione distrattiva di medio grado del bicipite femorale sinistro. Recuperabile dalla metà di dicembre.",
-      "unavailabilityMatchday": 15,
-      "unavailabilityMatchHash": "NAP-MIL"
+      "startingProbability": 55,
+      "probabilityMatchId": "18102",
+      "probabilityMatchHash": "NAP-MIL",
+      "unavailability": null,
+      "unavailabilityNote": null,
+      "unavailabilityMatchday": null,
+      "unavailabilityMatchHash": null
     },
     {
       "officialId": "7023",
@@ -1389,7 +1389,7 @@
       "sourceOrder": 43,
       "slot": 64,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 80,
+      "startingProbability": 85,
       "probabilityMatchId": "18100",
       "probabilityMatchHash": "LAZ-ROM",
       "unavailability": null,
@@ -1549,13 +1549,13 @@
       "sourceOrder": 41,
       "slot": 72,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 70,
-      "probabilityMatchId": "18098",
-      "probabilityMatchHash": "INT-TOR",
-      "unavailability": null,
-      "unavailabilityNote": null,
-      "unavailabilityMatchday": null,
-      "unavailabilityMatchHash": null
+      "startingProbability": null,
+      "probabilityMatchId": null,
+      "probabilityMatchHash": null,
+      "unavailability": "injured",
+      "unavailabilityNote": "Il polacco mercoledì sera in Champions League a Dortmund ha ravvisato un nuovo fastidio al piede che andrà valutato. A rischio la sua convocazione domenica in campionato contro il Torino.",
+      "unavailabilityMatchday": 15,
+      "unavailabilityMatchHash": "INT-TOR"
     },
     {
       "officialId": "2606",
@@ -1729,7 +1729,7 @@
       "sourceOrder": 226,
       "slot": 81,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 80,
+      "startingProbability": 60,
       "probabilityMatchId": "18098",
       "probabilityMatchHash": "INT-TOR",
       "unavailability": null,
@@ -2929,7 +2929,7 @@
       "sourceOrder": 126,
       "slot": 141,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 80,
+      "startingProbability": 75,
       "probabilityMatchId": "18097",
       "probabilityMatchHash": "COM-BOL",
       "unavailability": null,
@@ -3509,13 +3509,13 @@
       "sourceOrder": 139,
       "slot": 170,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": null,
-      "probabilityMatchId": null,
-      "probabilityMatchHash": null,
-      "unavailability": "injured",
-      "unavailabilityNote": "lo slovacco il 28 ottobre vittima a Monza di una lesione della sindesmosi tibio-peroneale senza instabilità, associata a lesione di basso grado del LPAA della caviglia sinistra. Recuperabile dalla seconda metà di dicembre.",
-      "unavailabilityMatchday": 15,
-      "unavailabilityMatchHash": "NAP-MIL"
+      "startingProbability": 50,
+      "probabilityMatchId": "18102",
+      "probabilityMatchHash": "NAP-MIL",
+      "unavailability": null,
+      "unavailabilityNote": null,
+      "unavailabilityMatchday": null,
+      "unavailabilityMatchHash": null
     },
     {
       "officialId": "6664",
@@ -3789,7 +3789,7 @@
       "sourceOrder": 296,
       "slot": 184,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 5,
+      "startingProbability": 30,
       "probabilityMatchId": "18097",
       "probabilityMatchHash": "COM-BOL",
       "unavailability": null,
@@ -4189,7 +4189,7 @@
       "sourceOrder": 100,
       "slot": 204,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 50,
+      "startingProbability": 60,
       "probabilityMatchId": "18098",
       "probabilityMatchHash": "INT-TOR",
       "unavailability": null,
@@ -4229,7 +4229,7 @@
       "sourceOrder": 73,
       "slot": 206,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 60,
       "probabilityMatchId": "18100",
       "probabilityMatchHash": "LAZ-ROM",
       "unavailability": null,
@@ -4849,7 +4849,7 @@
       "sourceOrder": 63,
       "slot": 237,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 75,
       "probabilityMatchId": "18097",
       "probabilityMatchHash": "COM-BOL",
       "unavailability": null,
@@ -5669,7 +5669,7 @@
       "sourceOrder": 437,
       "slot": 278,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 35,
+      "startingProbability": 40,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
@@ -5932,10 +5932,10 @@
       "startingProbability": null,
       "probabilityMatchId": null,
       "probabilityMatchHash": null,
-      "unavailability": "suspended",
-      "unavailabilityNote": "squalificato nella 15a giornata di campionato",
-      "unavailabilityMatchday": 15,
-      "unavailabilityMatchHash": "CAG-VEN"
+      "unavailability": null,
+      "unavailabilityNote": null,
+      "unavailabilityMatchday": null,
+      "unavailabilityMatchHash": null
     },
     {
       "officialId": "6893",
@@ -5989,13 +5989,13 @@
       "sourceOrder": 353,
       "slot": 294,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": null,
-      "probabilityMatchId": null,
-      "probabilityMatchHash": null,
-      "unavailability": "injured",
-      "unavailabilityNote": "il difensore costretto al cambio il 23 novembre a Monza per una esione del capo lungo del bicipite femorale della coscia sinistra, recuperabile dalla metà di dicembre.",
-      "unavailabilityMatchday": 15,
-      "unavailabilityMatchHash": "PAR-FIO"
+      "startingProbability": 30,
+      "probabilityMatchId": "18103",
+      "probabilityMatchHash": "PAR-FIO",
+      "unavailability": null,
+      "unavailabilityNote": null,
+      "unavailabilityMatchday": null,
+      "unavailabilityMatchHash": null
     },
     {
       "officialId": "6415",
@@ -6972,10 +6972,10 @@
       "startingProbability": null,
       "probabilityMatchId": null,
       "probabilityMatchHash": null,
-      "unavailability": "suspended",
-      "unavailabilityNote": "squalificato nella 15a giornata di campionato",
-      "unavailabilityMatchday": 15,
-      "unavailabilityMatchHash": "PAR-FIO"
+      "unavailability": null,
+      "unavailabilityNote": null,
+      "unavailabilityMatchday": null,
+      "unavailabilityMatchHash": null
     },
     {
       "officialId": "5757",
@@ -8469,7 +8469,7 @@
       "sourceOrder": 320,
       "slot": 418,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 35,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
@@ -9149,7 +9149,7 @@
       "sourceOrder": 522,
       "slot": 452,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 35,
+      "startingProbability": 70,
       "probabilityMatchId": "18098",
       "probabilityMatchHash": "INT-TOR",
       "unavailability": null,
@@ -9229,7 +9229,7 @@
       "sourceOrder": 317,
       "slot": 456,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 40,
+      "startingProbability": 35,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
@@ -9249,7 +9249,7 @@
       "sourceOrder": 123,
       "slot": 457,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 90,
+      "startingProbability": 60,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
@@ -10589,13 +10589,13 @@
       "sourceOrder": 458,
       "slot": 524,
       "addedAt": "2026-09-08T10:18:54.131Z",
-      "startingProbability": null,
-      "probabilityMatchId": null,
-      "probabilityMatchHash": null,
-      "unavailability": "injured",
-      "unavailabilityNote": "il centrocampista ai box per una lesione di primo grado al bicipite femorale della coscia destra, recuperabile dalla fine di dicembre.",
-      "unavailabilityMatchday": 15,
-      "unavailabilityMatchHash": "LEC-SAS"
+      "startingProbability": 25,
+      "probabilityMatchId": "18101",
+      "probabilityMatchHash": "LEC-SAS",
+      "unavailability": null,
+      "unavailabilityNote": null,
+      "unavailabilityMatchday": null,
+      "unavailabilityMatchHash": null
     },
     {
       "officialId": "7319",
@@ -10809,7 +10809,7 @@
       "sourceOrder": 544,
       "slot": 535,
       "addedAt": "2026-09-08T10:18:54.131Z",
-      "startingProbability": 35,
+      "startingProbability": 25,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
