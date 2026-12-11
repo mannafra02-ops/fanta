@@ -1,10 +1,10 @@
 {
   "schema": 3,
-  "updatedAt": "2026-12-10T19:36:08.971Z",
+  "updatedAt": "2026-12-11T10:11:45.603Z",
   "source": "https://www.fantacalcio.it/quotazioni-fantacalcio",
   "sourceLabel": "Fantacalcio.it · ruoli Classic, quotazioni, FVM, titolarità e indisponibili",
   "probabilitySource": "https://www.fantacalcio.it/probabili-formazioni-serie-a",
-  "probabilityUpdatedAt": "2026-12-10T19:36:08.971Z",
+  "probabilityUpdatedAt": "2026-12-11T10:11:45.603Z",
   "probabilityMatchday": 15,
   "probabilityMatches": [
     {
@@ -13,7 +13,7 @@
       "homeCode": "ATA",
       "awayCode": "GEN",
       "dateLabel": "lunedì 14 dicembre, 18:30",
-      "officialUpdatedLabel": "10/12/2026 - 17:39"
+      "officialUpdatedLabel": "11/12/2026 - 07:57"
     },
     {
       "matchId": "18096",
@@ -21,7 +21,7 @@
       "homeCode": "CAG",
       "awayCode": "VEN",
       "dateLabel": "sabato 12 dicembre, 15:00",
-      "officialUpdatedLabel": "10/12/2026 - 17:52"
+      "officialUpdatedLabel": "11/12/2026 - 07:57"
     },
     {
       "matchId": "18097",
@@ -29,7 +29,7 @@
       "homeCode": "COM",
       "awayCode": "BOL",
       "dateLabel": "sabato 12 dicembre, 20:45",
-      "officialUpdatedLabel": "10/12/2026 - 15:58"
+      "officialUpdatedLabel": "11/12/2026 - 07:57"
     },
     {
       "matchId": "18098",
@@ -37,7 +37,7 @@
       "homeCode": "INT",
       "awayCode": "TOR",
       "dateLabel": "domenica 13 dicembre, 15:00",
-      "officialUpdatedLabel": "10/12/2026 - 16:22"
+      "officialUpdatedLabel": "11/12/2026 - 07:57"
     },
     {
       "matchId": "18099",
@@ -45,7 +45,7 @@
       "homeCode": "JUV",
       "awayCode": "MON",
       "dateLabel": "lunedì 14 dicembre, 20:45",
-      "officialUpdatedLabel": "10/12/2026 - 16:01"
+      "officialUpdatedLabel": "11/12/2026 - 10:33"
     },
     {
       "matchId": "18100",
@@ -53,7 +53,7 @@
       "homeCode": "LAZ",
       "awayCode": "ROM",
       "dateLabel": "domenica 13 dicembre, 12:30",
-      "officialUpdatedLabel": "10/12/2026 - 16:49"
+      "officialUpdatedLabel": "11/12/2026 - 10:53"
     },
     {
       "matchId": "18101",
@@ -61,7 +61,7 @@
       "homeCode": "LEC",
       "awayCode": "SAS",
       "dateLabel": "sabato 12 dicembre, 18:00",
-      "officialUpdatedLabel": "10/12/2026 - 15:59"
+      "officialUpdatedLabel": "11/12/2026 - 07:57"
     },
     {
       "matchId": "18102",
@@ -69,7 +69,7 @@
       "homeCode": "NAP",
       "awayCode": "MIL",
       "dateLabel": "domenica 13 dicembre, 20:45",
-      "officialUpdatedLabel": "10/12/2026 - 16:04"
+      "officialUpdatedLabel": "11/12/2026 - 11:09"
     },
     {
       "matchId": "18103",
@@ -77,7 +77,7 @@
       "homeCode": "PAR",
       "awayCode": "FIO",
       "dateLabel": "domenica 13 dicembre, 18:00",
-      "officialUpdatedLabel": "10/12/2026 - 16:59"
+      "officialUpdatedLabel": "11/12/2026 - 07:58"
     },
     {
       "matchId": "18104",
@@ -85,13 +85,13 @@
       "homeCode": "UDI",
       "awayCode": "FRO",
       "dateLabel": "venerdì 11 dicembre, 20:45",
-      "officialUpdatedLabel": "10/12/2026 - 16:53"
+      "officialUpdatedLabel": "11/12/2026 - 07:58"
     }
   ],
   "probabilityPlayerCount": 458,
   "injurySource": "https://www.fantacalcio.it/infortunati-serie-a",
   "suspensionSource": "https://www.fantacalcio.it/serie-a/squalificati",
-  "availabilityUpdatedAt": "2026-12-10T19:36:08.971Z",
+  "availabilityUpdatedAt": "2026-12-11T10:11:45.603Z",
   "injuredCount": 62,
   "suspendedCount": 5,
   "activeCount": 607,
@@ -189,7 +189,7 @@
       "sourceOrder": 27,
       "slot": 4,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 80,
+      "startingProbability": 85,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
@@ -1129,7 +1129,7 @@
       "sourceOrder": 159,
       "slot": 51,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 70,
+      "startingProbability": 80,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
@@ -1589,7 +1589,7 @@
       "sourceOrder": 161,
       "slot": 74,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 80,
+      "startingProbability": 85,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
@@ -2013,7 +2013,7 @@
       "probabilityMatchId": null,
       "probabilityMatchHash": null,
       "unavailability": "injured",
-      "unavailabilityNote": "Il portiere KO il 19 novembre in allenamento vittima della frattura della quinta vertebra lombare e ipotizziamo un rientro in campo da gennaio.",
+      "unavailabilityNote": "Il portiere KO il 19 novembre in allenamento vittima della frattura della quinta vertebra lombare e ipotizziamo un rientro in campo da fine gennaio.",
       "unavailabilityMatchday": 15,
       "unavailabilityMatchHash": "NAP-MIL"
     },
@@ -3429,7 +3429,7 @@
       "sourceOrder": 365,
       "slot": 166,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 90,
+      "startingProbability": 60,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
@@ -3509,7 +3509,7 @@
       "sourceOrder": 139,
       "slot": 170,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 50,
+      "startingProbability": 60,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
@@ -4329,7 +4329,7 @@
       "sourceOrder": 212,
       "slot": 211,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 10,
+      "startingProbability": 30,
       "probabilityMatchId": "18099",
       "probabilityMatchHash": "JUV-MON",
       "unavailability": null,
@@ -5293,7 +5293,7 @@
       "probabilityMatchId": null,
       "probabilityMatchHash": null,
       "unavailability": "injured",
-      "unavailabilityNote": "il difensore operato nella seconda metà di luglio al menisco del ginocchio destro. Sta recuperando lentamente, ipotizziamo possa tornare arruolabile da fine dicembre.",
+      "unavailabilityNote": "il difensore operato nella seconda metà di luglio al menisco del ginocchio destro. Sta recuperando lentamente, ipotizziamo possa tornare arruolabile da inizio gennaio.",
       "unavailabilityMatchday": 15,
       "unavailabilityMatchHash": "NAP-MIL"
     },
@@ -5669,7 +5669,7 @@
       "sourceOrder": 437,
       "slot": 278,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 40,
+      "startingProbability": 55,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
@@ -6309,7 +6309,7 @@
       "sourceOrder": 316,
       "slot": 310,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 45,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
@@ -6333,7 +6333,7 @@
       "probabilityMatchId": null,
       "probabilityMatchHash": null,
       "unavailability": "injured",
-      "unavailabilityNote": "il brasiliano ai box per un guaio fisico che rimane da valutare, di certo assente domenica sera contro il Milan.",
+      "unavailabilityNote": "il brasiliano ai box per un guaio fisico che rimane da valutare. Di certo assente domenica sera contro il Milan, proverà a esserci il 20 dicembre a Bergamo, altrimenti rientrerà tra i convocati da inizio gennaio.",
       "unavailabilityMatchday": 15,
       "unavailabilityMatchHash": "NAP-MIL"
     },
@@ -7329,7 +7329,7 @@
       "sourceOrder": 209,
       "slot": 361,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 90,
+      "startingProbability": 80,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
@@ -7509,7 +7509,7 @@
       "sourceOrder": 318,
       "slot": 370,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 55,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
@@ -8509,7 +8509,7 @@
       "sourceOrder": 418,
       "slot": 420,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 50,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
@@ -9249,7 +9249,7 @@
       "sourceOrder": 123,
       "slot": 457,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 55,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
@@ -10809,7 +10809,7 @@
       "sourceOrder": 544,
       "slot": 535,
       "addedAt": "2026-09-08T10:18:54.131Z",
-      "startingProbability": 25,
+      "startingProbability": 20,
       "probabilityMatchId": "18102",
       "probabilityMatchHash": "NAP-MIL",
       "unavailability": null,
