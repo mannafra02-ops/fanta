@@ -1,10 +1,10 @@
 {
   "schema": 3,
-  "updatedAt": "2026-12-16T03:41:50.599Z",
+  "updatedAt": "2026-12-16T15:20:28.406Z",
   "source": "https://www.fantacalcio.it/quotazioni-fantacalcio",
   "sourceLabel": "Fantacalcio.it · ruoli Classic, quotazioni, FVM, titolarità e indisponibili",
   "probabilitySource": "https://www.fantacalcio.it/probabili-formazioni-serie-a",
-  "probabilityUpdatedAt": "2026-12-16T03:41:50.599Z",
+  "probabilityUpdatedAt": "2026-12-16T15:20:28.406Z",
   "probabilityMatchday": 16,
   "probabilityMatches": [
     {
@@ -13,7 +13,7 @@
       "homeCode": "ATA",
       "awayCode": "NAP",
       "dateLabel": "domenica 20 dicembre, 20:45",
-      "officialUpdatedLabel": "15/12/2026 - 21:34"
+      "officialUpdatedLabel": "16/12/2026 - 11:40"
     },
     {
       "matchId": "18106",
@@ -21,7 +21,7 @@
       "homeCode": "FIO",
       "awayCode": "BOL",
       "dateLabel": "domenica 20 dicembre, 12:30",
-      "officialUpdatedLabel": "15/12/2026 - 23:46"
+      "officialUpdatedLabel": "16/12/2026 - 13:28"
     },
     {
       "matchId": "18107",
@@ -29,7 +29,7 @@
       "homeCode": "FRO",
       "awayCode": "LAZ",
       "dateLabel": "venerdì 18 dicembre, 18:30",
-      "officialUpdatedLabel": "15/12/2026 - 16:36"
+      "officialUpdatedLabel": "16/12/2026 - 11:40"
     },
     {
       "matchId": "18108",
@@ -37,7 +37,7 @@
       "homeCode": "GEN",
       "awayCode": "UDI",
       "dateLabel": "domenica 20 dicembre, 18:00",
-      "officialUpdatedLabel": "15/12/2026 - 21:38"
+      "officialUpdatedLabel": "16/12/2026 - 11:40"
     },
     {
       "matchId": "18109",
@@ -45,7 +45,7 @@
       "homeCode": "LEC",
       "awayCode": "INT",
       "dateLabel": "venerdì 18 dicembre, 20:45",
-      "officialUpdatedLabel": "15/12/2026 - 21:38"
+      "officialUpdatedLabel": "16/12/2026 - 14:43"
     },
     {
       "matchId": "18110",
@@ -53,7 +53,7 @@
       "homeCode": "MIL",
       "awayCode": "COM",
       "dateLabel": "sabato 19 dicembre, 18:00",
-      "officialUpdatedLabel": "15/12/2026 - 21:33"
+      "officialUpdatedLabel": "16/12/2026 - 11:40"
     },
     {
       "matchId": "18111",
@@ -61,7 +61,7 @@
       "homeCode": "ROM",
       "awayCode": "JUV",
       "dateLabel": "sabato 19 dicembre, 20:45",
-      "officialUpdatedLabel": "15/12/2026 - 17:13"
+      "officialUpdatedLabel": "16/12/2026 - 11:40"
     },
     {
       "matchId": "18112",
@@ -69,7 +69,7 @@
       "homeCode": "SAS",
       "awayCode": "PAR",
       "dateLabel": "sabato 19 dicembre, 15:00",
-      "officialUpdatedLabel": "15/12/2026 - 10:44"
+      "officialUpdatedLabel": "16/12/2026 - 11:40"
     },
     {
       "matchId": "18113",
@@ -77,7 +77,7 @@
       "homeCode": "TOR",
       "awayCode": "CAG",
       "dateLabel": "domenica 20 dicembre, 15:00",
-      "officialUpdatedLabel": "15/12/2026 - 10:44"
+      "officialUpdatedLabel": "16/12/2026 - 11:41"
     },
     {
       "matchId": "18114",
@@ -85,14 +85,14 @@
       "homeCode": "VEN",
       "awayCode": "MON",
       "dateLabel": "domenica 20 dicembre, 15:00",
-      "officialUpdatedLabel": "15/12/2026 - 10:43"
+      "officialUpdatedLabel": "16/12/2026 - 11:43"
     }
   ],
-  "probabilityPlayerCount": 457,
+  "probabilityPlayerCount": 456,
   "injurySource": "https://www.fantacalcio.it/infortunati-serie-a",
   "suspensionSource": "https://www.fantacalcio.it/serie-a/squalificati",
-  "availabilityUpdatedAt": "2026-12-16T03:41:50.599Z",
-  "injuredCount": 64,
+  "availabilityUpdatedAt": "2026-12-16T15:20:28.406Z",
+  "injuredCount": 65,
   "suspendedCount": 5,
   "activeCount": 607,
   "totalCount": 607,
@@ -289,13 +289,13 @@
       "sourceOrder": 30,
       "slot": 9,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 50,
-      "probabilityMatchId": "18106",
-      "probabilityMatchHash": "FIO-BOL",
-      "unavailability": null,
-      "unavailabilityNote": null,
-      "unavailabilityMatchday": null,
-      "unavailabilityMatchHash": null
+      "startingProbability": null,
+      "probabilityMatchId": null,
+      "probabilityMatchHash": null,
+      "unavailability": "injured",
+      "unavailabilityNote": "Il centrocampista offensivo dei rossoblù il 15 dicembre in Coppa Italia ha rimediato una forte contusione alla schiena e salterà la trasferta di domenica contro la Fiorentina in campionato. Da valutare in vista della 17a giornata.",
+      "unavailabilityMatchday": 16,
+      "unavailabilityMatchHash": "FIO-BOL"
     },
     {
       "officialId": "2097",
@@ -869,7 +869,7 @@
       "sourceOrder": 9,
       "slot": 38,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 90,
+      "startingProbability": 75,
       "probabilityMatchId": "18107",
       "probabilityMatchHash": "FRO-LAZ",
       "unavailability": null,
@@ -1469,7 +1469,7 @@
       "sourceOrder": 286,
       "slot": 68,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 90,
+      "startingProbability": 80,
       "probabilityMatchId": "18108",
       "probabilityMatchHash": "GEN-UDI",
       "unavailability": null,
@@ -2149,7 +2149,7 @@
       "sourceOrder": 42,
       "slot": 102,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 90,
       "probabilityMatchId": "18106",
       "probabilityMatchHash": "FIO-BOL",
       "unavailability": null,
@@ -3689,7 +3689,7 @@
       "sourceOrder": 169,
       "slot": 179,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 75,
+      "startingProbability": 80,
       "probabilityMatchId": "18106",
       "probabilityMatchHash": "FIO-BOL",
       "unavailability": null,
@@ -4329,7 +4329,7 @@
       "sourceOrder": 240,
       "slot": 211,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 60,
       "probabilityMatchId": "18114",
       "probabilityMatchHash": "VEN-MON",
       "unavailability": null,
@@ -4609,7 +4609,7 @@
       "sourceOrder": 292,
       "slot": 225,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 80,
+      "startingProbability": 60,
       "probabilityMatchId": "18109",
       "probabilityMatchHash": "LEC-INT",
       "unavailability": null,
@@ -6409,7 +6409,7 @@
       "sourceOrder": 144,
       "slot": 315,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 65,
+      "startingProbability": 60,
       "probabilityMatchId": "18111",
       "probabilityMatchHash": "ROM-JUV",
       "unavailability": null,
@@ -7289,7 +7289,7 @@
       "sourceOrder": 159,
       "slot": 359,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 80,
+      "startingProbability": 60,
       "probabilityMatchId": "18109",
       "probabilityMatchHash": "LEC-INT",
       "unavailability": null,
@@ -8949,7 +8949,7 @@
       "sourceOrder": 114,
       "slot": 442,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 90,
+      "startingProbability": 80,
       "probabilityMatchId": "18106",
       "probabilityMatchHash": "FIO-BOL",
       "unavailability": null,
@@ -12009,7 +12009,7 @@
       "sourceOrder": 294,
       "slot": 595,
       "addedAt": "2026-11-06T14:13:40.056Z",
-      "startingProbability": 85,
+      "startingProbability": 80,
       "probabilityMatchId": "18106",
       "probabilityMatchHash": "FIO-BOL",
       "unavailability": null,
