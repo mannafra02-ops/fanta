@@ -1,10 +1,10 @@
 {
   "schema": 3,
-  "updatedAt": "2026-12-17T15:02:37.157Z",
+  "updatedAt": "2026-12-17T20:32:19.155Z",
   "source": "https://www.fantacalcio.it/quotazioni-fantacalcio",
   "sourceLabel": "Fantacalcio.it · ruoli Classic, quotazioni, FVM, titolarità e indisponibili",
   "probabilitySource": "https://www.fantacalcio.it/probabili-formazioni-serie-a",
-  "probabilityUpdatedAt": "2026-12-17T15:02:37.157Z",
+  "probabilityUpdatedAt": "2026-12-17T20:32:19.155Z",
   "probabilityMatchday": 16,
   "probabilityMatches": [
     {
@@ -13,7 +13,7 @@
       "homeCode": "ATA",
       "awayCode": "NAP",
       "dateLabel": "domenica 20 dicembre, 20:45",
-      "officialUpdatedLabel": "17/12/2026 - 15:26"
+      "officialUpdatedLabel": "17/12/2026 - 17:06"
     },
     {
       "matchId": "18106",
@@ -21,7 +21,7 @@
       "homeCode": "FIO",
       "awayCode": "BOL",
       "dateLabel": "domenica 20 dicembre, 12:30",
-      "officialUpdatedLabel": "17/12/2026 - 14:24"
+      "officialUpdatedLabel": "17/12/2026 - 18:35"
     },
     {
       "matchId": "18107",
@@ -29,7 +29,7 @@
       "homeCode": "FRO",
       "awayCode": "LAZ",
       "dateLabel": "venerdì 18 dicembre, 18:30",
-      "officialUpdatedLabel": "17/12/2026 - 15:18"
+      "officialUpdatedLabel": "17/12/2026 - 17:30"
     },
     {
       "matchId": "18108",
@@ -53,7 +53,7 @@
       "homeCode": "MIL",
       "awayCode": "COM",
       "dateLabel": "sabato 19 dicembre, 18:00",
-      "officialUpdatedLabel": "17/12/2026 - 14:23"
+      "officialUpdatedLabel": "17/12/2026 - 18:31"
     },
     {
       "matchId": "18111",
@@ -61,7 +61,7 @@
       "homeCode": "ROM",
       "awayCode": "JUV",
       "dateLabel": "sabato 19 dicembre, 20:45",
-      "officialUpdatedLabel": "17/12/2026 - 14:13"
+      "officialUpdatedLabel": "17/12/2026 - 17:59"
     },
     {
       "matchId": "18112",
@@ -77,7 +77,7 @@
       "homeCode": "TOR",
       "awayCode": "CAG",
       "dateLabel": "domenica 20 dicembre, 15:00",
-      "officialUpdatedLabel": "17/12/2026 - 15:17"
+      "officialUpdatedLabel": "17/12/2026 - 18:36"
     },
     {
       "matchId": "18114",
@@ -88,11 +88,11 @@
       "officialUpdatedLabel": "17/12/2026 - 14:45"
     }
   ],
-  "probabilityPlayerCount": 456,
+  "probabilityPlayerCount": 458,
   "injurySource": "https://www.fantacalcio.it/infortunati-serie-a",
   "suspensionSource": "https://www.fantacalcio.it/serie-a/squalificati",
-  "availabilityUpdatedAt": "2026-12-17T15:02:37.157Z",
-  "injuredCount": 65,
+  "availabilityUpdatedAt": "2026-12-17T20:32:19.155Z",
+  "injuredCount": 63,
   "suspendedCount": 5,
   "activeCount": 607,
   "totalCount": 607,
@@ -1329,7 +1329,7 @@
       "sourceOrder": 176,
       "slot": 61,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 50,
       "probabilityMatchId": "18107",
       "probabilityMatchHash": "FRO-LAZ",
       "unavailability": null,
@@ -1389,7 +1389,7 @@
       "sourceOrder": 37,
       "slot": 64,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 65,
+      "startingProbability": 55,
       "probabilityMatchId": "18107",
       "probabilityMatchHash": "FRO-LAZ",
       "unavailability": null,
@@ -1609,7 +1609,7 @@
       "sourceOrder": 69,
       "slot": 75,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 90,
+      "startingProbability": 60,
       "probabilityMatchId": "18111",
       "probabilityMatchHash": "ROM-JUV",
       "unavailability": null,
@@ -2149,7 +2149,7 @@
       "sourceOrder": 42,
       "slot": 102,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 90,
+      "startingProbability": 55,
       "probabilityMatchId": "18106",
       "probabilityMatchHash": "FIO-BOL",
       "unavailability": null,
@@ -2509,7 +2509,7 @@
       "sourceOrder": 353,
       "slot": 120,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 40,
+      "startingProbability": 55,
       "probabilityMatchId": "18106",
       "probabilityMatchHash": "FIO-BOL",
       "unavailability": null,
@@ -2689,7 +2689,7 @@
       "sourceOrder": 138,
       "slot": 129,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 55,
       "probabilityMatchId": "18107",
       "probabilityMatchHash": "FRO-LAZ",
       "unavailability": null,
@@ -3349,7 +3349,7 @@
       "sourceOrder": 209,
       "slot": 162,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 40,
+      "startingProbability": 80,
       "probabilityMatchId": "18107",
       "probabilityMatchHash": "FRO-LAZ",
       "unavailability": null,
@@ -3909,13 +3909,13 @@
       "sourceOrder": 342,
       "slot": 190,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": null,
-      "probabilityMatchId": null,
-      "probabilityMatchHash": null,
-      "unavailability": "injured",
-      "unavailabilityNote": "il colombiano condizionato da una lesione di basso grado al quadricipite femorale; rientro dalla seconda metà di dicembre, ma da valutare la convocazione già per domenica a Torino.",
-      "unavailabilityMatchday": 16,
-      "unavailabilityMatchHash": "TOR-CAG"
+      "startingProbability": 40,
+      "probabilityMatchId": "18113",
+      "probabilityMatchHash": "TOR-CAG",
+      "unavailability": null,
+      "unavailabilityNote": null,
+      "unavailabilityMatchday": null,
+      "unavailabilityMatchHash": null
     },
     {
       "officialId": "4870",
@@ -4249,7 +4249,7 @@
       "sourceOrder": 314,
       "slot": 207,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 60,
       "probabilityMatchId": "18107",
       "probabilityMatchHash": "FRO-LAZ",
       "unavailability": null,
@@ -4869,13 +4869,13 @@
       "sourceOrder": 199,
       "slot": 238,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": null,
-      "probabilityMatchId": null,
-      "probabilityMatchHash": null,
-      "unavailability": "injured",
-      "unavailabilityNote": "il centrocampista KO il 29 novembre contro la Juve vittima di un guaio muscolare alla gamba e assente contro Bologna e Monza. Da valutare in settimana verso la sfida di sabato in casa del Milan nella 16a di campionato.",
-      "unavailabilityMatchday": 16,
-      "unavailabilityMatchHash": "MIL-COM"
+      "startingProbability": 60,
+      "probabilityMatchId": "18110",
+      "probabilityMatchHash": "MIL-COM",
+      "unavailability": null,
+      "unavailabilityNote": null,
+      "unavailabilityMatchday": null,
+      "unavailabilityMatchHash": null
     },
     {
       "officialId": "6678",
@@ -4889,7 +4889,7 @@
       "sourceOrder": 133,
       "slot": 239,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 55,
       "probabilityMatchId": "18110",
       "probabilityMatchHash": "MIL-COM",
       "unavailability": null,
@@ -5949,7 +5949,7 @@
       "sourceOrder": 236,
       "slot": 292,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 40,
       "probabilityMatchId": "18110",
       "probabilityMatchHash": "MIL-COM",
       "unavailability": null,
@@ -6333,7 +6333,7 @@
       "probabilityMatchId": null,
       "probabilityMatchHash": null,
       "unavailability": "injured",
-      "unavailabilityNote": "il brasiliano ai box per un guaio fisico. Assente domenica scorsa contro il Milan, proverà a esserci il 20 dicembre a Bergamo, altrimenti rientrerà tra i convocati da inizio gennaio.",
+      "unavailabilityNote": "il brasiliano ai box per un guaio fisico. Assente contro Milan e Atalanta, da valutare rientro da gennaio.",
       "unavailabilityMatchday": 16,
       "unavailabilityMatchHash": "ATA-NAP"
     },
@@ -6489,7 +6489,7 @@
       "sourceOrder": 78,
       "slot": 319,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 40,
       "probabilityMatchId": "18106",
       "probabilityMatchHash": "FIO-BOL",
       "unavailability": null,
@@ -9169,7 +9169,7 @@
       "sourceOrder": 453,
       "slot": 453,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 40,
+      "startingProbability": 25,
       "probabilityMatchId": "18111",
       "probabilityMatchHash": "ROM-JUV",
       "unavailability": null,
