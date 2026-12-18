@@ -1,10 +1,10 @@
 {
   "schema": 3,
-  "updatedAt": "2026-12-17T20:32:19.155Z",
+  "updatedAt": "2026-12-18T14:58:26.138Z",
   "source": "https://www.fantacalcio.it/quotazioni-fantacalcio",
   "sourceLabel": "Fantacalcio.it · ruoli Classic, quotazioni, FVM, titolarità e indisponibili",
   "probabilitySource": "https://www.fantacalcio.it/probabili-formazioni-serie-a",
-  "probabilityUpdatedAt": "2026-12-17T20:32:19.155Z",
+  "probabilityUpdatedAt": "2026-12-18T14:58:26.138Z",
   "probabilityMatchday": 16,
   "probabilityMatches": [
     {
@@ -13,7 +13,7 @@
       "homeCode": "ATA",
       "awayCode": "NAP",
       "dateLabel": "domenica 20 dicembre, 20:45",
-      "officialUpdatedLabel": "17/12/2026 - 17:06"
+      "officialUpdatedLabel": "18/12/2026 - 14:31"
     },
     {
       "matchId": "18106",
@@ -21,7 +21,7 @@
       "homeCode": "FIO",
       "awayCode": "BOL",
       "dateLabel": "domenica 20 dicembre, 12:30",
-      "officialUpdatedLabel": "17/12/2026 - 18:35"
+      "officialUpdatedLabel": "18/12/2026 - 15:25"
     },
     {
       "matchId": "18107",
@@ -29,7 +29,7 @@
       "homeCode": "FRO",
       "awayCode": "LAZ",
       "dateLabel": "venerdì 18 dicembre, 18:30",
-      "officialUpdatedLabel": "17/12/2026 - 17:30"
+      "officialUpdatedLabel": "18/12/2026 - 14:23"
     },
     {
       "matchId": "18108",
@@ -37,7 +37,7 @@
       "homeCode": "GEN",
       "awayCode": "UDI",
       "dateLabel": "domenica 20 dicembre, 18:00",
-      "officialUpdatedLabel": "17/12/2026 - 15:09"
+      "officialUpdatedLabel": "18/12/2026 - 13:47"
     },
     {
       "matchId": "18109",
@@ -45,7 +45,7 @@
       "homeCode": "LEC",
       "awayCode": "INT",
       "dateLabel": "venerdì 18 dicembre, 20:45",
-      "officialUpdatedLabel": "17/12/2026 - 15:28"
+      "officialUpdatedLabel": "18/12/2026 - 11:20"
     },
     {
       "matchId": "18110",
@@ -53,7 +53,7 @@
       "homeCode": "MIL",
       "awayCode": "COM",
       "dateLabel": "sabato 19 dicembre, 18:00",
-      "officialUpdatedLabel": "17/12/2026 - 18:31"
+      "officialUpdatedLabel": "18/12/2026 - 14:22"
     },
     {
       "matchId": "18111",
@@ -61,7 +61,7 @@
       "homeCode": "ROM",
       "awayCode": "JUV",
       "dateLabel": "sabato 19 dicembre, 20:45",
-      "officialUpdatedLabel": "17/12/2026 - 17:59"
+      "officialUpdatedLabel": "18/12/2026 - 15:19"
     },
     {
       "matchId": "18112",
@@ -69,7 +69,7 @@
       "homeCode": "SAS",
       "awayCode": "PAR",
       "dateLabel": "sabato 19 dicembre, 15:00",
-      "officialUpdatedLabel": "17/12/2026 - 14:21"
+      "officialUpdatedLabel": "18/12/2026 - 15:24"
     },
     {
       "matchId": "18113",
@@ -77,7 +77,7 @@
       "homeCode": "TOR",
       "awayCode": "CAG",
       "dateLabel": "domenica 20 dicembre, 15:00",
-      "officialUpdatedLabel": "17/12/2026 - 18:36"
+      "officialUpdatedLabel": "18/12/2026 - 14:33"
     },
     {
       "matchId": "18114",
@@ -85,17 +85,17 @@
       "homeCode": "VEN",
       "awayCode": "MON",
       "dateLabel": "domenica 20 dicembre, 15:00",
-      "officialUpdatedLabel": "17/12/2026 - 14:45"
+      "officialUpdatedLabel": "18/12/2026 - 15:02"
     }
   ],
-  "probabilityPlayerCount": 458,
+  "probabilityPlayerCount": 460,
   "injurySource": "https://www.fantacalcio.it/infortunati-serie-a",
   "suspensionSource": "https://www.fantacalcio.it/serie-a/squalificati",
-  "availabilityUpdatedAt": "2026-12-17T20:32:19.155Z",
-  "injuredCount": 63,
+  "availabilityUpdatedAt": "2026-12-18T14:58:26.138Z",
+  "injuredCount": 60,
   "suspendedCount": 5,
-  "activeCount": 607,
-  "totalCount": 607,
+  "activeCount": 608,
+  "totalCount": 608,
   "players": [
     {
       "officialId": "5585",
@@ -293,7 +293,7 @@
       "probabilityMatchId": null,
       "probabilityMatchHash": null,
       "unavailability": "injured",
-      "unavailabilityNote": "Il centrocampista offensivo dei rossoblù il 15 dicembre in Coppa Italia ha rimediato una forte contusione alla schiena e salterà la trasferta di domenica contro la Fiorentina in campionato. Da valutare in vista della 17a giornata.",
+      "unavailabilityNote": "Il centrocampista offensivo dei rossoblù il 15 dicembre in Coppa Italia ha rimediato una forte contusione all'emitorace sinistro e salterà la trasferta di domenica contro la Fiorentina in campionato. Da valutare in vista della 17a giornata.",
       "unavailabilityMatchday": 16,
       "unavailabilityMatchHash": "FIO-BOL"
     },
@@ -449,7 +449,7 @@
       "sourceOrder": 157,
       "slot": 17,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 25,
       "probabilityMatchId": "18111",
       "probabilityMatchHash": "ROM-JUV",
       "unavailability": null,
@@ -489,7 +489,7 @@
       "sourceOrder": 98,
       "slot": 19,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 60,
       "probabilityMatchId": "18105",
       "probabilityMatchHash": "ATA-NAP",
       "unavailability": null,
@@ -709,7 +709,7 @@
       "sourceOrder": 206,
       "slot": 30,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 30,
       "probabilityMatchId": "18109",
       "probabilityMatchHash": "LEC-INT",
       "unavailability": null,
@@ -969,7 +969,7 @@
       "sourceOrder": 178,
       "slot": 43,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 70,
       "probabilityMatchId": "18109",
       "probabilityMatchHash": "LEC-INT",
       "unavailability": null,
@@ -1013,7 +1013,7 @@
       "probabilityMatchId": null,
       "probabilityMatchHash": null,
       "unavailability": "injured",
-      "unavailabilityNote": "nell'allenamento del 9 dicembre il difensore ha rimediato una lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia. Rischio operazione, tempi di recupero da valutare (senza operazione potrebbe rivedersi dalla metà di gennaio).",
+      "unavailabilityNote": "nell'allenamento del 9 dicembre il difensore ha rimediato una lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia. Rischio operazione, tempi di recupero da valutare (senza operazione potrebbe rivedersi dalla prima metà di gennaio).",
       "unavailabilityMatchday": 16,
       "unavailabilityMatchHash": "ROM-JUV"
     },
@@ -1089,7 +1089,7 @@
       "sourceOrder": 156,
       "slot": 49,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 80,
+      "startingProbability": 60,
       "probabilityMatchId": "18109",
       "probabilityMatchHash": "LEC-INT",
       "unavailability": null,
@@ -1349,7 +1349,7 @@
       "sourceOrder": 120,
       "slot": 62,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 50,
+      "startingProbability": 55,
       "probabilityMatchId": "18109",
       "probabilityMatchHash": "LEC-INT",
       "unavailability": null,
@@ -1389,7 +1389,7 @@
       "sourceOrder": 37,
       "slot": 64,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 60,
       "probabilityMatchId": "18107",
       "probabilityMatchHash": "FRO-LAZ",
       "unavailability": null,
@@ -1949,7 +1949,7 @@
       "sourceOrder": 88,
       "slot": 92,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 60,
       "probabilityMatchId": "18111",
       "probabilityMatchHash": "ROM-JUV",
       "unavailability": null,
@@ -2069,7 +2069,7 @@
       "sourceOrder": 288,
       "slot": 98,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 60,
       "probabilityMatchId": "18112",
       "probabilityMatchHash": "SAS-PAR",
       "unavailability": null,
@@ -2149,7 +2149,7 @@
       "sourceOrder": 42,
       "slot": 102,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 50,
       "probabilityMatchId": "18106",
       "probabilityMatchHash": "FIO-BOL",
       "unavailability": null,
@@ -2249,13 +2249,13 @@
       "sourceOrder": 238,
       "slot": 107,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": null,
-      "probabilityMatchId": null,
-      "probabilityMatchHash": null,
-      "unavailability": "injured",
-      "unavailabilityNote": "Il difensore alle prese con una sindrome da ipotensione liquorale, trattata l'1 dicembre mediante una procedura terapeutica mininvasiva (blood patch epidurale), con progressivo miglioramento del quadro clinico. Assente nel prossimo turno di campionato, ipotizziamo un suo rientro solamente dalla sosta natalizia.",
-      "unavailabilityMatchday": 16,
-      "unavailabilityMatchHash": "GEN-UDI"
+      "startingProbability": 20,
+      "probabilityMatchId": "18108",
+      "probabilityMatchHash": "GEN-UDI",
+      "unavailability": null,
+      "unavailabilityNote": null,
+      "unavailabilityMatchday": null,
+      "unavailabilityMatchHash": null
     },
     {
       "officialId": "5672",
@@ -2469,7 +2469,7 @@
       "sourceOrder": 95,
       "slot": 118,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 55,
       "probabilityMatchId": "18112",
       "probabilityMatchHash": "SAS-PAR",
       "unavailability": null,
@@ -2609,7 +2609,7 @@
       "sourceOrder": 62,
       "slot": 125,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 70,
       "probabilityMatchId": "18109",
       "probabilityMatchHash": "LEC-INT",
       "unavailability": null,
@@ -4629,7 +4629,7 @@
       "sourceOrder": 390,
       "slot": 226,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 40,
+      "startingProbability": 50,
       "probabilityMatchId": "18111",
       "probabilityMatchHash": "ROM-JUV",
       "unavailability": null,
@@ -4969,7 +4969,7 @@
       "sourceOrder": 155,
       "slot": 243,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 60,
       "probabilityMatchId": "18107",
       "probabilityMatchHash": "FRO-LAZ",
       "unavailability": null,
@@ -5129,9 +5129,9 @@
       "sourceOrder": 239,
       "slot": 251,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 20,
-      "probabilityMatchId": "18107",
-      "probabilityMatchHash": "FRO-LAZ",
+      "startingProbability": null,
+      "probabilityMatchId": null,
+      "probabilityMatchHash": null,
       "unavailability": null,
       "unavailabilityNote": null,
       "unavailabilityMatchday": null,
@@ -5973,7 +5973,7 @@
       "probabilityMatchId": null,
       "probabilityMatchHash": null,
       "unavailability": "injured",
-      "unavailabilityNote": "il terzino mancino viola KO il 7 dicembre contro il Cagliari vittima di un guaio muscolare alla gamba. Condizioni da valutare e di certo assente domenica al Franchi contro il Bologna in campionato, rischia un lungo stop.",
+      "unavailabilityNote": "il terzino mancino viola KO il 7 dicembre contro il Cagliari vittima di una lesione mio-tendinea del bicipite femorale della coscia destra, tentativo di rientro dall'inizio di febbraio.",
       "unavailabilityMatchday": 16,
       "unavailabilityMatchHash": "FIO-BOL"
     },
@@ -7429,13 +7429,13 @@
       "sourceOrder": 369,
       "slot": 366,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": null,
-      "probabilityMatchId": null,
-      "probabilityMatchHash": null,
-      "unavailability": "injured",
-      "unavailabilityNote": "il difensore alle prese con un'infiammazione al ginocchio; forfait lunedì scorso contro la Juventus e ora da valutare in vista di domenica a Venezia nella 16a giornata di A.",
-      "unavailabilityMatchday": 16,
-      "unavailabilityMatchHash": "VEN-MON"
+      "startingProbability": 40,
+      "probabilityMatchId": "18114",
+      "probabilityMatchHash": "VEN-MON",
+      "unavailability": null,
+      "unavailabilityNote": null,
+      "unavailabilityMatchday": null,
+      "unavailabilityMatchHash": null
     },
     {
       "officialId": "7238",
@@ -7469,7 +7469,7 @@
       "sourceOrder": 279,
       "slot": 368,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 80,
+      "startingProbability": 60,
       "probabilityMatchId": "18114",
       "probabilityMatchHash": "VEN-MON",
       "unavailability": null,
@@ -7789,13 +7789,13 @@
       "sourceOrder": 330,
       "slot": 384,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": null,
-      "probabilityMatchId": null,
-      "probabilityMatchHash": null,
-      "unavailability": "injured",
-      "unavailabilityNote": "L'attaccante vittima di un problema alla caviglia a fine settembre. Ha deciso di operarsi, lungo stop di circa tre mesi e possibile ritorno in campo da fine gennaio.",
-      "unavailabilityMatchday": 16,
-      "unavailabilityMatchHash": "GEN-UDI"
+      "startingProbability": 30,
+      "probabilityMatchId": "18108",
+      "probabilityMatchHash": "GEN-UDI",
+      "unavailability": null,
+      "unavailabilityNote": null,
+      "unavailabilityMatchday": null,
+      "unavailabilityMatchHash": null
     },
     {
       "officialId": "6890",
@@ -8149,7 +8149,7 @@
       "sourceOrder": 340,
       "slot": 402,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 50,
+      "startingProbability": 55,
       "probabilityMatchId": "18106",
       "probabilityMatchHash": "FIO-BOL",
       "unavailability": null,
@@ -8329,7 +8329,7 @@
       "sourceOrder": 121,
       "slot": 411,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 90,
+      "startingProbability": 80,
       "probabilityMatchId": "18107",
       "probabilityMatchHash": "FRO-LAZ",
       "unavailability": null,
@@ -8989,7 +8989,7 @@
       "sourceOrder": 443,
       "slot": 444,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 35,
+      "startingProbability": 50,
       "probabilityMatchId": "18106",
       "probabilityMatchHash": "FIO-BOL",
       "unavailability": null,
@@ -9149,7 +9149,7 @@
       "sourceOrder": 452,
       "slot": 452,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 70,
+      "startingProbability": 50,
       "probabilityMatchId": "18109",
       "probabilityMatchHash": "LEC-INT",
       "unavailability": null,
@@ -10289,7 +10289,7 @@
       "sourceOrder": 268,
       "slot": 509,
       "addedAt": "2026-09-08T10:18:54.131Z",
-      "startingProbability": 40,
+      "startingProbability": 70,
       "probabilityMatchId": "18109",
       "probabilityMatchHash": "LEC-INT",
       "unavailability": null,
@@ -10469,9 +10469,9 @@
       "sourceOrder": 529,
       "slot": 518,
       "addedAt": "2026-09-08T10:18:54.131Z",
-      "startingProbability": 10,
-      "probabilityMatchId": "18107",
-      "probabilityMatchHash": "FRO-LAZ",
+      "startingProbability": null,
+      "probabilityMatchId": null,
+      "probabilityMatchHash": null,
       "unavailability": null,
       "unavailabilityNote": null,
       "unavailabilityMatchday": null,
@@ -12186,7 +12186,7 @@
       "quotation": 1,
       "fvm": 1,
       "active": true,
-      "sourceOrder": 606,
+      "sourceOrder": 607,
       "slot": 604,
       "addedAt": "2026-11-25T14:15:37.421Z",
       "startingProbability": null,
@@ -12232,6 +12232,26 @@
       "startingProbability": 20,
       "probabilityMatchId": "18112",
       "probabilityMatchHash": "SAS-PAR",
+      "unavailability": null,
+      "unavailabilityNote": null,
+      "unavailabilityMatchday": null,
+      "unavailabilityMatchHash": null
+    },
+    {
+      "officialId": "7652",
+      "name": "Vinciati",
+      "role": "A",
+      "teamCode": "UDI",
+      "initialQuotation": 1,
+      "quotation": 1,
+      "fvm": 1,
+      "active": true,
+      "sourceOrder": 606,
+      "slot": 607,
+      "addedAt": "2026-12-18T14:58:26.127Z",
+      "startingProbability": 15,
+      "probabilityMatchId": "18108",
+      "probabilityMatchHash": "GEN-UDI",
       "unavailability": null,
       "unavailabilityNote": null,
       "unavailabilityMatchday": null,
