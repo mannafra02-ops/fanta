@@ -1,10 +1,10 @@
 {
   "schema": 3,
-  "updatedAt": "2026-12-21T17:52:40.643Z",
+  "updatedAt": "2026-12-22T11:28:58.410Z",
   "source": "https://www.fantacalcio.it/quotazioni-fantacalcio",
   "sourceLabel": "Fantacalcio.it · ruoli Classic, quotazioni, FVM, titolarità e indisponibili",
   "probabilitySource": "https://www.fantacalcio.it/probabili-formazioni-serie-a",
-  "probabilityUpdatedAt": "2026-12-21T17:52:40.643Z",
+  "probabilityUpdatedAt": "2026-12-22T11:28:58.410Z",
   "probabilityMatchday": 17,
   "probabilityMatches": [
     {
@@ -13,7 +13,7 @@
       "homeCode": "BOL",
       "awayCode": "JUV",
       "dateLabel": "domenica 03 gennaio, 20:45",
-      "officialUpdatedLabel": "21/12/2026 - 11:15"
+      "officialUpdatedLabel": "22/12/2026 - 08:07"
     },
     {
       "matchId": "18116",
@@ -21,7 +21,7 @@
       "homeCode": "CAG",
       "awayCode": "GEN",
       "dateLabel": "sabato 02 gennaio, 12:30",
-      "officialUpdatedLabel": "21/12/2026 - 10:49"
+      "officialUpdatedLabel": "22/12/2026 - 08:07"
     },
     {
       "matchId": "18117",
@@ -29,7 +29,7 @@
       "homeCode": "COM",
       "awayCode": "LEC",
       "dateLabel": "domenica 03 gennaio, 15:00",
-      "officialUpdatedLabel": "21/12/2026 - 10:48"
+      "officialUpdatedLabel": "22/12/2026 - 08:07"
     },
     {
       "matchId": "18118",
@@ -37,7 +37,7 @@
       "homeCode": "FIO",
       "awayCode": "LAZ",
       "dateLabel": "sabato 02 gennaio, 15:00",
-      "officialUpdatedLabel": "21/12/2026 - 10:49"
+      "officialUpdatedLabel": "22/12/2026 - 10:35"
     },
     {
       "matchId": "18119",
@@ -45,7 +45,7 @@
       "homeCode": "INT",
       "awayCode": "SAS",
       "dateLabel": "domenica 03 gennaio, 12:30",
-      "officialUpdatedLabel": "21/12/2026 - 11:14"
+      "officialUpdatedLabel": "22/12/2026 - 08:07"
     },
     {
       "matchId": "18120",
@@ -53,7 +53,7 @@
       "homeCode": "MON",
       "awayCode": "MIL",
       "dateLabel": "sabato 02 gennaio, 20:45",
-      "officialUpdatedLabel": "21/12/2026 - 10:48"
+      "officialUpdatedLabel": "22/12/2026 - 08:08"
     },
     {
       "matchId": "18121",
@@ -61,7 +61,7 @@
       "homeCode": "PAR",
       "awayCode": "NAP",
       "dateLabel": "domenica 03 gennaio, 18:00",
-      "officialUpdatedLabel": "21/12/2026 - 16:09"
+      "officialUpdatedLabel": "22/12/2026 - 08:08"
     },
     {
       "matchId": "18122",
@@ -69,7 +69,7 @@
       "homeCode": "ROM",
       "awayCode": "FRO",
       "dateLabel": "sabato 02 gennaio, 18:00",
-      "officialUpdatedLabel": "21/12/2026 - 10:49"
+      "officialUpdatedLabel": "22/12/2026 - 08:08"
     },
     {
       "matchId": "18123",
@@ -77,7 +77,7 @@
       "homeCode": "TOR",
       "awayCode": "VEN",
       "dateLabel": "sabato 02 gennaio, 15:00",
-      "officialUpdatedLabel": "21/12/2026 - 17:08"
+      "officialUpdatedLabel": "22/12/2026 - 08:08"
     },
     {
       "matchId": "18124",
@@ -85,13 +85,13 @@
       "homeCode": "UDI",
       "awayCode": "ATA",
       "dateLabel": "domenica 03 gennaio, 15:00",
-      "officialUpdatedLabel": "21/12/2026 - 10:52"
+      "officialUpdatedLabel": "22/12/2026 - 08:08"
     }
   ],
   "probabilityPlayerCount": 460,
   "injurySource": "https://www.fantacalcio.it/infortunati-serie-a",
   "suspensionSource": "https://www.fantacalcio.it/serie-a/squalificati",
-  "availabilityUpdatedAt": "2026-12-21T17:52:40.643Z",
+  "availabilityUpdatedAt": "2026-12-22T11:28:58.410Z",
   "injuredCount": 58,
   "suspendedCount": 3,
   "activeCount": 608,
@@ -1773,7 +1773,7 @@
       "probabilityMatchId": null,
       "probabilityMatchHash": null,
       "unavailability": "injured",
-      "unavailabilityNote": "il centrocampista offensivo viola si è fermato il 20 dicembre contro il Bologna al Franchi per un fastidio muscolare alla gamba che andrà valutato. Verso il forfait nella 17a contro la Lazio.",
+      "unavailabilityNote": "il centrocampista offensivo viola si è fermato il 20 dicembre contro il Bologna al Franchi per un fastidio alla caviglia che andrà valutato. Verso il forfait nella 17a contro la Lazio.",
       "unavailabilityMatchday": 17,
       "unavailabilityMatchHash": "FIO-LAZ"
     },
@@ -2793,7 +2793,7 @@
       "probabilityMatchId": null,
       "probabilityMatchHash": null,
       "unavailability": "injured",
-      "unavailabilityNote": "il centrocampista azzurro fermo dal 21 novembre per una lesione di alto grado del bicipite femorale della coscia sinistra. Lungo stop e ipotizziamo un rientro da febbraio.",
+      "unavailabilityNote": "il centrocampista azzurro fermo dal 21 novembre per una lesione di alto grado del bicipite femorale della coscia sinistra. Lungo stop e rientro da inizio febbraio.",
       "unavailabilityMatchday": 17,
       "unavailabilityMatchHash": "PAR-NAP"
     },
