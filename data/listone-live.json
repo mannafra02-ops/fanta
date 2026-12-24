@@ -1,10 +1,10 @@
 {
   "schema": 3,
-  "updatedAt": "2026-12-23T18:57:43.082Z",
+  "updatedAt": "2026-12-24T15:40:05.886Z",
   "source": "https://www.fantacalcio.it/quotazioni-fantacalcio",
   "sourceLabel": "Fantacalcio.it · ruoli Classic, quotazioni, FVM, titolarità e indisponibili",
   "probabilitySource": "https://www.fantacalcio.it/probabili-formazioni-serie-a",
-  "probabilityUpdatedAt": "2026-12-23T18:57:43.082Z",
+  "probabilityUpdatedAt": "2026-12-24T15:40:05.886Z",
   "probabilityMatchday": 17,
   "probabilityMatches": [
     {
@@ -13,7 +13,7 @@
       "homeCode": "BOL",
       "awayCode": "JUV",
       "dateLabel": "domenica 03 gennaio, 20:45",
-      "officialUpdatedLabel": "23/12/2026 - 15:51"
+      "officialUpdatedLabel": "24/12/2026 - 12:04"
     },
     {
       "matchId": "18116",
@@ -21,7 +21,7 @@
       "homeCode": "CAG",
       "awayCode": "GEN",
       "dateLabel": "sabato 02 gennaio, 12:30",
-      "officialUpdatedLabel": "23/12/2026 - 15:51"
+      "officialUpdatedLabel": "24/12/2026 - 12:04"
     },
     {
       "matchId": "18117",
@@ -29,7 +29,7 @@
       "homeCode": "COM",
       "awayCode": "LEC",
       "dateLabel": "domenica 03 gennaio, 15:00",
-      "officialUpdatedLabel": "23/12/2026 - 15:51"
+      "officialUpdatedLabel": "24/12/2026 - 12:04"
     },
     {
       "matchId": "18118",
@@ -37,7 +37,7 @@
       "homeCode": "FIO",
       "awayCode": "LAZ",
       "dateLabel": "sabato 02 gennaio, 15:00",
-      "officialUpdatedLabel": "23/12/2026 - 15:51"
+      "officialUpdatedLabel": "24/12/2026 - 12:04"
     },
     {
       "matchId": "18119",
@@ -45,7 +45,7 @@
       "homeCode": "INT",
       "awayCode": "SAS",
       "dateLabel": "domenica 03 gennaio, 12:30",
-      "officialUpdatedLabel": "23/12/2026 - 15:51"
+      "officialUpdatedLabel": "24/12/2026 - 12:04"
     },
     {
       "matchId": "18120",
@@ -53,7 +53,7 @@
       "homeCode": "MON",
       "awayCode": "MIL",
       "dateLabel": "sabato 02 gennaio, 20:45",
-      "officialUpdatedLabel": "23/12/2026 - 15:51"
+      "officialUpdatedLabel": "24/12/2026 - 12:04"
     },
     {
       "matchId": "18121",
@@ -61,7 +61,7 @@
       "homeCode": "PAR",
       "awayCode": "NAP",
       "dateLabel": "domenica 03 gennaio, 18:00",
-      "officialUpdatedLabel": "23/12/2026 - 15:51"
+      "officialUpdatedLabel": "24/12/2026 - 12:04"
     },
     {
       "matchId": "18122",
@@ -69,7 +69,7 @@
       "homeCode": "ROM",
       "awayCode": "FRO",
       "dateLabel": "sabato 02 gennaio, 18:00",
-      "officialUpdatedLabel": "23/12/2026 - 15:51"
+      "officialUpdatedLabel": "24/12/2026 - 12:04"
     },
     {
       "matchId": "18123",
@@ -77,7 +77,7 @@
       "homeCode": "TOR",
       "awayCode": "VEN",
       "dateLabel": "sabato 02 gennaio, 15:00",
-      "officialUpdatedLabel": "23/12/2026 - 15:51"
+      "officialUpdatedLabel": "24/12/2026 - 12:04"
     },
     {
       "matchId": "18124",
@@ -85,7 +85,7 @@
       "homeCode": "UDI",
       "awayCode": "ATA",
       "dateLabel": "domenica 03 gennaio, 15:00",
-      "officialUpdatedLabel": "23/12/2026 - 15:51"
+      "officialUpdatedLabel": "24/12/2026 - 12:04"
     }
   ],
   "probabilityPlayerCount": 459,
