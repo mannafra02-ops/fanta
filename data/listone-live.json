@@ -1,10 +1,10 @@
 {
   "schema": 3,
-  "updatedAt": "2026-12-24T15:40:05.886Z",
+  "updatedAt": "2026-12-28T18:57:28.157Z",
   "source": "https://www.fantacalcio.it/quotazioni-fantacalcio",
   "sourceLabel": "Fantacalcio.it · ruoli Classic, quotazioni, FVM, titolarità e indisponibili",
   "probabilitySource": "https://www.fantacalcio.it/probabili-formazioni-serie-a",
-  "probabilityUpdatedAt": "2026-12-24T15:40:05.886Z",
+  "probabilityUpdatedAt": "2026-12-28T18:57:28.157Z",
   "probabilityMatchday": 17,
   "probabilityMatches": [
     {
@@ -13,7 +13,7 @@
       "homeCode": "BOL",
       "awayCode": "JUV",
       "dateLabel": "domenica 03 gennaio, 20:45",
-      "officialUpdatedLabel": "24/12/2026 - 12:04"
+      "officialUpdatedLabel": "28/12/2026 - 10:03"
     },
     {
       "matchId": "18116",
@@ -21,7 +21,7 @@
       "homeCode": "CAG",
       "awayCode": "GEN",
       "dateLabel": "sabato 02 gennaio, 12:30",
-      "officialUpdatedLabel": "24/12/2026 - 12:04"
+      "officialUpdatedLabel": "28/12/2026 - 10:03"
     },
     {
       "matchId": "18117",
@@ -29,7 +29,7 @@
       "homeCode": "COM",
       "awayCode": "LEC",
       "dateLabel": "domenica 03 gennaio, 15:00",
-      "officialUpdatedLabel": "24/12/2026 - 12:04"
+      "officialUpdatedLabel": "28/12/2026 - 10:17"
     },
     {
       "matchId": "18118",
@@ -37,7 +37,7 @@
       "homeCode": "FIO",
       "awayCode": "LAZ",
       "dateLabel": "sabato 02 gennaio, 15:00",
-      "officialUpdatedLabel": "24/12/2026 - 12:04"
+      "officialUpdatedLabel": "28/12/2026 - 11:47"
     },
     {
       "matchId": "18119",
@@ -45,7 +45,7 @@
       "homeCode": "INT",
       "awayCode": "SAS",
       "dateLabel": "domenica 03 gennaio, 12:30",
-      "officialUpdatedLabel": "24/12/2026 - 12:04"
+      "officialUpdatedLabel": "28/12/2026 - 13:11"
     },
     {
       "matchId": "18120",
@@ -53,7 +53,7 @@
       "homeCode": "MON",
       "awayCode": "MIL",
       "dateLabel": "sabato 02 gennaio, 20:45",
-      "officialUpdatedLabel": "24/12/2026 - 12:04"
+      "officialUpdatedLabel": "28/12/2026 - 10:03"
     },
     {
       "matchId": "18121",
@@ -61,7 +61,7 @@
       "homeCode": "PAR",
       "awayCode": "NAP",
       "dateLabel": "domenica 03 gennaio, 18:00",
-      "officialUpdatedLabel": "24/12/2026 - 12:04"
+      "officialUpdatedLabel": "28/12/2026 - 10:03"
     },
     {
       "matchId": "18122",
@@ -69,7 +69,7 @@
       "homeCode": "ROM",
       "awayCode": "FRO",
       "dateLabel": "sabato 02 gennaio, 18:00",
-      "officialUpdatedLabel": "24/12/2026 - 12:04"
+      "officialUpdatedLabel": "28/12/2026 - 11:36"
     },
     {
       "matchId": "18123",
@@ -77,7 +77,7 @@
       "homeCode": "TOR",
       "awayCode": "VEN",
       "dateLabel": "sabato 02 gennaio, 15:00",
-      "officialUpdatedLabel": "24/12/2026 - 12:04"
+      "officialUpdatedLabel": "28/12/2026 - 10:04"
     },
     {
       "matchId": "18124",
@@ -85,14 +85,14 @@
       "homeCode": "UDI",
       "awayCode": "ATA",
       "dateLabel": "domenica 03 gennaio, 15:00",
-      "officialUpdatedLabel": "24/12/2026 - 12:04"
+      "officialUpdatedLabel": "28/12/2026 - 10:04"
     }
   ],
-  "probabilityPlayerCount": 459,
+  "probabilityPlayerCount": 461,
   "injurySource": "https://www.fantacalcio.it/infortunati-serie-a",
   "suspensionSource": "https://www.fantacalcio.it/serie-a/squalificati",
-  "availabilityUpdatedAt": "2026-12-23T00:26:23.085Z",
-  "injuredCount": 59,
+  "availabilityUpdatedAt": "2026-12-28T18:57:28.157Z",
+  "injuredCount": 57,
   "suspendedCount": 3,
   "activeCount": 608,
   "totalCount": 608,
@@ -153,7 +153,7 @@
       "probabilityMatchId": null,
       "probabilityMatchHash": null,
       "unavailability": "injured",
-      "unavailabilityNote": "Il cursore di fascia dei nerazzurri frenato il 22 dicembre in Supercoppa Italiana da un problema muscolare alla coscia sinistra che andrà valutato. A rischio forfait alla ripresa del campionato contro il Sassuolo.",
+      "unavailabilityNote": "Il cursore di fascia dei nerazzurri frenato il 22 dicembre in Supercoppa Italiana da un risentimento muscolare all'adduttore destro, tentativo di rientro in campionato dalla prima metà di gennaio.",
       "unavailabilityMatchday": 17,
       "unavailabilityMatchHash": "INT-SAS"
     },
@@ -313,7 +313,7 @@
       "probabilityMatchId": null,
       "probabilityMatchHash": null,
       "unavailability": "injured",
-      "unavailabilityNote": "l'attaccante si sottoporrà a nuove cure per un problema osseo alla gamba destra. Ipotizziamo un recupero da fine gennaio, ma la situazione rimane da monitorare.",
+      "unavailabilityNote": "l'attaccante si sottoporrà a nuove cure per un problema osseo alla gamba destra. Ipotizziamo un recupero da febbraio, ma la situazione rimane da monitorare.",
       "unavailabilityMatchday": 17,
       "unavailabilityMatchHash": "COM-LEC"
     },
@@ -629,7 +629,7 @@
       "sourceOrder": 32,
       "slot": 26,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 60,
       "probabilityMatchId": "18122",
       "probabilityMatchHash": "ROM-FRO",
       "unavailability": null,
@@ -1009,7 +1009,7 @@
       "sourceOrder": 188,
       "slot": 45,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 25,
+      "startingProbability": 15,
       "probabilityMatchId": "18122",
       "probabilityMatchHash": "ROM-FRO",
       "unavailability": null,
@@ -2049,7 +2049,7 @@
       "sourceOrder": 70,
       "slot": 97,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 80,
+      "startingProbability": 60,
       "probabilityMatchId": "18118",
       "probabilityMatchHash": "FIO-LAZ",
       "unavailability": null,
@@ -2949,7 +2949,7 @@
       "sourceOrder": 435,
       "slot": 142,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 15,
+      "startingProbability": 30,
       "probabilityMatchId": "18122",
       "probabilityMatchHash": "ROM-FRO",
       "unavailability": null,
@@ -3389,7 +3389,7 @@
       "sourceOrder": 139,
       "slot": 164,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 85,
+      "startingProbability": 75,
       "probabilityMatchId": "18117",
       "probabilityMatchHash": "COM-LEC",
       "unavailability": null,
@@ -4169,13 +4169,13 @@
       "sourceOrder": 61,
       "slot": 203,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": null,
-      "probabilityMatchId": null,
-      "probabilityMatchHash": null,
-      "unavailability": "injured",
-      "unavailabilityNote": "il difensore in ripresa da un lieve risentimento al soleo della gamba destra, recuperabile dall'inizio di gennaio ma da valutare la convocazione già contro il Sassuolo nella 17a giornata.",
-      "unavailabilityMatchday": 17,
-      "unavailabilityMatchHash": "INT-SAS"
+      "startingProbability": 25,
+      "probabilityMatchId": "18119",
+      "probabilityMatchHash": "INT-SAS",
+      "unavailability": null,
+      "unavailabilityNote": null,
+      "unavailabilityMatchday": null,
+      "unavailabilityMatchHash": null
     },
     {
       "officialId": "6669",
@@ -4269,7 +4269,7 @@
       "sourceOrder": 64,
       "slot": 208,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 100,
+      "startingProbability": 90,
       "probabilityMatchId": "18117",
       "probabilityMatchHash": "COM-LEC",
       "unavailability": null,
@@ -6209,7 +6209,7 @@
       "sourceOrder": 244,
       "slot": 305,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 100,
+      "startingProbability": 90,
       "probabilityMatchId": "18117",
       "probabilityMatchHash": "COM-LEC",
       "unavailability": null,
@@ -7229,7 +7229,7 @@
       "sourceOrder": 356,
       "slot": 356,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 100,
+      "startingProbability": 80,
       "probabilityMatchId": "18117",
       "probabilityMatchHash": "COM-LEC",
       "unavailability": null,
@@ -8229,13 +8229,13 @@
       "sourceOrder": 307,
       "slot": 406,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": null,
-      "probabilityMatchId": null,
-      "probabilityMatchHash": null,
-      "unavailability": "injured",
-      "unavailabilityNote": "il difensore il 15 ottobre contro l'Inter ha rimediato una lesione mio-fasciale a carico del capo lungo del bicipite femorale della coscia destra, rientro dall'inizio di gennaio e da valutare la convocazione nella 17a contro la Lazio.",
-      "unavailabilityMatchday": 17,
-      "unavailabilityMatchHash": "FIO-LAZ"
+      "startingProbability": 30,
+      "probabilityMatchId": "18118",
+      "probabilityMatchHash": "FIO-LAZ",
+      "unavailability": null,
+      "unavailabilityNote": null,
+      "unavailabilityMatchday": null,
+      "unavailabilityMatchHash": null
     },
     {
       "officialId": "7175",
@@ -8389,7 +8389,7 @@
       "sourceOrder": 245,
       "slot": 414,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 100,
+      "startingProbability": 80,
       "probabilityMatchId": "18117",
       "probabilityMatchHash": "COM-LEC",
       "unavailability": null,
@@ -11869,7 +11869,7 @@
       "sourceOrder": 436,
       "slot": 588,
       "addedAt": "2026-09-08T10:18:54.131Z",
-      "startingProbability": 55,
+      "startingProbability": 60,
       "probabilityMatchId": "18117",
       "probabilityMatchHash": "COM-LEC",
       "unavailability": null,
