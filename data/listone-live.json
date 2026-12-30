@@ -1,10 +1,10 @@
 {
   "schema": 3,
-  "updatedAt": "2026-12-29T22:11:53.350Z",
+  "updatedAt": "2026-12-30T16:20:11.059Z",
   "source": "https://www.fantacalcio.it/quotazioni-fantacalcio",
   "sourceLabel": "Fantacalcio.it · ruoli Classic, quotazioni, FVM, titolarità e indisponibili",
   "probabilitySource": "https://www.fantacalcio.it/probabili-formazioni-serie-a",
-  "probabilityUpdatedAt": "2026-12-29T22:11:53.350Z",
+  "probabilityUpdatedAt": "2026-12-30T16:20:11.059Z",
   "probabilityMatchday": 17,
   "probabilityMatches": [
     {
@@ -13,7 +13,7 @@
       "homeCode": "BOL",
       "awayCode": "JUV",
       "dateLabel": "domenica 03 gennaio, 20:45",
-      "officialUpdatedLabel": "29/12/2026 - 19:41"
+      "officialUpdatedLabel": "30/12/2026 - 13:04"
     },
     {
       "matchId": "18116",
@@ -21,7 +21,7 @@
       "homeCode": "CAG",
       "awayCode": "GEN",
       "dateLabel": "sabato 02 gennaio, 12:30",
-      "officialUpdatedLabel": "29/12/2026 - 19:39"
+      "officialUpdatedLabel": "30/12/2026 - 13:45"
     },
     {
       "matchId": "18117",
@@ -29,7 +29,7 @@
       "homeCode": "COM",
       "awayCode": "LEC",
       "dateLabel": "domenica 03 gennaio, 15:00",
-      "officialUpdatedLabel": "29/12/2026 - 15:40"
+      "officialUpdatedLabel": "30/12/2026 - 14:29"
     },
     {
       "matchId": "18118",
@@ -37,7 +37,7 @@
       "homeCode": "FIO",
       "awayCode": "LAZ",
       "dateLabel": "sabato 02 gennaio, 15:00",
-      "officialUpdatedLabel": "29/12/2026 - 11:09"
+      "officialUpdatedLabel": "30/12/2026 - 16:38"
     },
     {
       "matchId": "18119",
@@ -45,7 +45,7 @@
       "homeCode": "INT",
       "awayCode": "SAS",
       "dateLabel": "domenica 03 gennaio, 12:30",
-      "officialUpdatedLabel": "29/12/2026 - 10:27"
+      "officialUpdatedLabel": "30/12/2026 - 14:55"
     },
     {
       "matchId": "18120",
@@ -53,7 +53,7 @@
       "homeCode": "MON",
       "awayCode": "MIL",
       "dateLabel": "sabato 02 gennaio, 20:45",
-      "officialUpdatedLabel": "29/12/2026 - 11:09"
+      "officialUpdatedLabel": "30/12/2026 - 14:50"
     },
     {
       "matchId": "18121",
@@ -61,7 +61,7 @@
       "homeCode": "PAR",
       "awayCode": "NAP",
       "dateLabel": "domenica 03 gennaio, 18:00",
-      "officialUpdatedLabel": "29/12/2026 - 10:27"
+      "officialUpdatedLabel": "30/12/2026 - 15:26"
     },
     {
       "matchId": "18122",
@@ -69,7 +69,7 @@
       "homeCode": "ROM",
       "awayCode": "FRO",
       "dateLabel": "sabato 02 gennaio, 18:00",
-      "officialUpdatedLabel": "29/12/2026 - 18:04"
+      "officialUpdatedLabel": "30/12/2026 - 15:09"
     },
     {
       "matchId": "18123",
@@ -77,7 +77,7 @@
       "homeCode": "TOR",
       "awayCode": "VEN",
       "dateLabel": "sabato 02 gennaio, 15:00",
-      "officialUpdatedLabel": "29/12/2026 - 10:27"
+      "officialUpdatedLabel": "30/12/2026 - 14:22"
     },
     {
       "matchId": "18124",
@@ -85,14 +85,14 @@
       "homeCode": "UDI",
       "awayCode": "ATA",
       "dateLabel": "domenica 03 gennaio, 15:00",
-      "officialUpdatedLabel": "29/12/2026 - 10:27"
+      "officialUpdatedLabel": "30/12/2026 - 15:31"
     }
   ],
-  "probabilityPlayerCount": 459,
+  "probabilityPlayerCount": 460,
   "injurySource": "https://www.fantacalcio.it/infortunati-serie-a",
   "suspensionSource": "https://www.fantacalcio.it/serie-a/squalificati",
-  "availabilityUpdatedAt": "2026-12-29T22:11:53.350Z",
-  "injuredCount": 59,
+  "availabilityUpdatedAt": "2026-12-30T16:20:11.059Z",
+  "injuredCount": 58,
   "suspendedCount": 3,
   "activeCount": 609,
   "totalCount": 609,
@@ -289,7 +289,7 @@
       "sourceOrder": 42,
       "slot": 9,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 50,
+      "startingProbability": 55,
       "probabilityMatchId": "18115",
       "probabilityMatchHash": "BOL-JUV",
       "unavailability": null,
@@ -629,7 +629,7 @@
       "sourceOrder": 32,
       "slot": 26,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 80,
       "probabilityMatchId": "18122",
       "probabilityMatchHash": "ROM-FRO",
       "unavailability": null,
@@ -1589,7 +1589,7 @@
       "sourceOrder": 160,
       "slot": 74,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 85,
       "probabilityMatchId": "18121",
       "probabilityMatchHash": "PAR-NAP",
       "unavailability": null,
@@ -1609,7 +1609,7 @@
       "sourceOrder": 79,
       "slot": 75,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 25,
       "probabilityMatchId": "18122",
       "probabilityMatchHash": "ROM-FRO",
       "unavailability": null,
@@ -1773,7 +1773,7 @@
       "probabilityMatchId": null,
       "probabilityMatchHash": null,
       "unavailability": "injured",
-      "unavailabilityNote": "il centrocampista offensivo viola si è fermato il 20 dicembre contro il Bologna al Franchi per un fastidio alla caviglia che andrà valutato. Verso il forfait nella 17a contro la Lazio.",
+      "unavailabilityNote": "il centrocampista offensivo viola si è fermato il 20 dicembre contro il Bologna al Franchi per un fastidio alla caviglia. Da valutare un recupero in extremis per sabato nella 17a contro la Lazio.",
       "unavailabilityMatchday": 17,
       "unavailabilityMatchHash": "FIO-LAZ"
     },
@@ -1849,7 +1849,7 @@
       "sourceOrder": 346,
       "slot": 87,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 50,
+      "startingProbability": 55,
       "probabilityMatchId": "18117",
       "probabilityMatchHash": "COM-LEC",
       "unavailability": null,
@@ -2049,7 +2049,7 @@
       "sourceOrder": 70,
       "slot": 97,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 55,
       "probabilityMatchId": "18118",
       "probabilityMatchHash": "FIO-LAZ",
       "unavailability": null,
@@ -2069,7 +2069,7 @@
       "sourceOrder": 293,
       "slot": 98,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 50,
       "probabilityMatchId": "18121",
       "probabilityMatchHash": "PAR-NAP",
       "unavailability": null,
@@ -2149,7 +2149,7 @@
       "sourceOrder": 41,
       "slot": 102,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 65,
+      "startingProbability": 60,
       "probabilityMatchId": "18115",
       "probabilityMatchHash": "BOL-JUV",
       "unavailability": null,
@@ -2509,7 +2509,7 @@
       "sourceOrder": 403,
       "slot": 120,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 60,
       "probabilityMatchId": "18118",
       "probabilityMatchHash": "FIO-LAZ",
       "unavailability": null,
@@ -3489,7 +3489,7 @@
       "sourceOrder": 283,
       "slot": 169,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 55,
       "probabilityMatchId": "18121",
       "probabilityMatchHash": "PAR-NAP",
       "unavailability": null,
@@ -3549,7 +3549,7 @@
       "sourceOrder": 369,
       "slot": 172,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 50,
+      "startingProbability": 40,
       "probabilityMatchId": "18122",
       "probabilityMatchHash": "ROM-FRO",
       "unavailability": null,
@@ -3769,7 +3769,7 @@
       "sourceOrder": 118,
       "slot": 183,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 50,
       "probabilityMatchId": "18115",
       "probabilityMatchHash": "BOL-JUV",
       "unavailability": null,
@@ -4889,7 +4889,7 @@
       "sourceOrder": 156,
       "slot": 239,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 50,
+      "startingProbability": 40,
       "probabilityMatchId": "18117",
       "probabilityMatchHash": "COM-LEC",
       "unavailability": null,
@@ -5709,7 +5709,7 @@
       "sourceOrder": 72,
       "slot": 280,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 80,
+      "startingProbability": 90,
       "probabilityMatchId": "18122",
       "probabilityMatchHash": "ROM-FRO",
       "unavailability": null,
@@ -6093,7 +6093,7 @@
       "probabilityMatchId": null,
       "probabilityMatchHash": null,
       "unavailability": "injured",
-      "unavailabilityNote": "Il 10 del Grifone fermo ai box da fine dicembre vittima di una lesione muscolare di media entità al polpaccio, tentativo di rientro dalla metà di febbraio.",
+      "unavailabilityNote": "Il 10 del Grifone fermo ai box da fine dicembre vittima di una lesione muscolare di media entità al polpaccio, ipotesi di rientro dalla metà di febbraio.",
       "unavailabilityMatchday": 17,
       "unavailabilityMatchHash": "CAG-GEN"
     },
@@ -6409,7 +6409,7 @@
       "sourceOrder": 145,
       "slot": 315,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 40,
+      "startingProbability": 60,
       "probabilityMatchId": "18122",
       "probabilityMatchHash": "ROM-FRO",
       "unavailability": null,
@@ -6629,7 +6629,7 @@
       "sourceOrder": 93,
       "slot": 326,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 60,
       "probabilityMatchId": "18121",
       "probabilityMatchHash": "PAR-NAP",
       "unavailability": null,
@@ -6869,7 +6869,7 @@
       "sourceOrder": 399,
       "slot": 338,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 40,
+      "startingProbability": 35,
       "probabilityMatchId": "18117",
       "probabilityMatchHash": "COM-LEC",
       "unavailability": null,
@@ -7249,13 +7249,13 @@
       "sourceOrder": 319,
       "slot": 357,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": null,
-      "probabilityMatchId": null,
-      "probabilityMatchHash": null,
-      "unavailability": "injured",
-      "unavailabilityNote": "il centrocampista KO a Napoli il 6 dicembre vittima di una lesione di primo grado del terzo inferiore del retto femorale della gamba destra. Rientro dall'inizio di gennaio, ma da valutare la convocazione già per il 3 a Como.",
-      "unavailabilityMatchday": 17,
-      "unavailabilityMatchHash": "COM-LEC"
+      "startingProbability": 30,
+      "probabilityMatchId": "18117",
+      "probabilityMatchHash": "COM-LEC",
+      "unavailability": null,
+      "unavailabilityNote": null,
+      "unavailabilityMatchday": null,
+      "unavailabilityMatchHash": null
     },
     {
       "officialId": "7318",
@@ -7509,7 +7509,7 @@
       "sourceOrder": 322,
       "slot": 370,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 80,
+      "startingProbability": 70,
       "probabilityMatchId": "18121",
       "probabilityMatchHash": "PAR-NAP",
       "unavailability": null,
@@ -7629,7 +7629,7 @@
       "sourceOrder": 427,
       "slot": 376,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 50,
+      "startingProbability": 55,
       "probabilityMatchId": "18121",
       "probabilityMatchHash": "PAR-NAP",
       "unavailability": null,
@@ -8069,7 +8069,7 @@
       "sourceOrder": 151,
       "slot": 398,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 25,
+      "startingProbability": 15,
       "probabilityMatchId": "18116",
       "probabilityMatchHash": "CAG-GEN",
       "unavailability": null,
@@ -8229,7 +8229,7 @@
       "sourceOrder": 307,
       "slot": 406,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 30,
+      "startingProbability": 35,
       "probabilityMatchId": "18118",
       "probabilityMatchHash": "FIO-LAZ",
       "unavailability": null,
@@ -8249,7 +8249,7 @@
       "sourceOrder": 270,
       "slot": 407,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 30,
       "probabilityMatchId": "18118",
       "probabilityMatchHash": "FIO-LAZ",
       "unavailability": null,
@@ -8449,7 +8449,7 @@
       "sourceOrder": 416,
       "slot": 417,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 50,
       "probabilityMatchId": "18117",
       "probabilityMatchHash": "COM-LEC",
       "unavailability": null,
@@ -8849,7 +8849,7 @@
       "sourceOrder": 116,
       "slot": 437,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 80,
+      "startingProbability": 60,
       "probabilityMatchId": "18122",
       "probabilityMatchHash": "ROM-FRO",
       "unavailability": null,
@@ -9029,7 +9029,7 @@
       "sourceOrder": 449,
       "slot": 446,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 50,
+      "startingProbability": 55,
       "probabilityMatchId": "18118",
       "probabilityMatchHash": "FIO-LAZ",
       "unavailability": null,
@@ -10809,7 +10809,7 @@
       "sourceOrder": 541,
       "slot": 535,
       "addedAt": "2026-09-08T10:18:54.131Z",
-      "startingProbability": 70,
+      "startingProbability": 50,
       "probabilityMatchId": "18121",
       "probabilityMatchHash": "PAR-NAP",
       "unavailability": null,
