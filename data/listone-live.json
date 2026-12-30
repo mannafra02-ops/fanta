@@ -1,10 +1,10 @@
 {
   "schema": 3,
-  "updatedAt": "2026-12-30T16:20:11.059Z",
+  "updatedAt": "2026-12-30T22:02:18.459Z",
   "source": "https://www.fantacalcio.it/quotazioni-fantacalcio",
   "sourceLabel": "Fantacalcio.it · ruoli Classic, quotazioni, FVM, titolarità e indisponibili",
   "probabilitySource": "https://www.fantacalcio.it/probabili-formazioni-serie-a",
-  "probabilityUpdatedAt": "2026-12-30T16:20:11.059Z",
+  "probabilityUpdatedAt": "2026-12-30T22:02:18.459Z",
   "probabilityMatchday": 17,
   "probabilityMatches": [
     {
@@ -21,7 +21,7 @@
       "homeCode": "CAG",
       "awayCode": "GEN",
       "dateLabel": "sabato 02 gennaio, 12:30",
-      "officialUpdatedLabel": "30/12/2026 - 13:45"
+      "officialUpdatedLabel": "30/12/2026 - 21:12"
     },
     {
       "matchId": "18117",
@@ -61,7 +61,7 @@
       "homeCode": "PAR",
       "awayCode": "NAP",
       "dateLabel": "domenica 03 gennaio, 18:00",
-      "officialUpdatedLabel": "30/12/2026 - 15:26"
+      "officialUpdatedLabel": "30/12/2026 - 21:12"
     },
     {
       "matchId": "18122",
@@ -88,7 +88,7 @@
       "officialUpdatedLabel": "30/12/2026 - 15:31"
     }
   ],
-  "probabilityPlayerCount": 460,
+  "probabilityPlayerCount": 461,
   "injurySource": "https://www.fantacalcio.it/infortunati-serie-a",
   "suspensionSource": "https://www.fantacalcio.it/serie-a/squalificati",
   "availabilityUpdatedAt": "2026-12-30T16:20:11.059Z",
@@ -1889,7 +1889,7 @@
       "sourceOrder": 136,
       "slot": 89,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 70,
+      "startingProbability": 55,
       "probabilityMatchId": "18116",
       "probabilityMatchHash": "CAG-GEN",
       "unavailability": null,
@@ -4669,7 +4669,7 @@
       "sourceOrder": 170,
       "slot": 228,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 60,
+      "startingProbability": 55,
       "probabilityMatchId": "18116",
       "probabilityMatchHash": "CAG-GEN",
       "unavailability": null,
@@ -6069,7 +6069,7 @@
       "sourceOrder": 408,
       "slot": 298,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": 55,
+      "startingProbability": 40,
       "probabilityMatchId": "18116",
       "probabilityMatchHash": "CAG-GEN",
       "unavailability": null,
@@ -8501,7 +8501,7 @@
       "officialId": "6215",
       "name": "Lucca",
       "role": "A",
-      "teamCode": "NAP",
+      "teamCode": "GEN",
       "initialQuotation": 3,
       "quotation": 3,
       "fvm": 8,
@@ -8509,9 +8509,9 @@
       "sourceOrder": 421,
       "slot": 420,
       "addedAt": "2026-09-08T10:18:54.130Z",
-      "startingProbability": null,
-      "probabilityMatchId": null,
-      "probabilityMatchHash": null,
+      "startingProbability": 60,
+      "probabilityMatchId": "18116",
+      "probabilityMatchHash": "CAG-GEN",
       "unavailability": null,
       "unavailabilityNote": null,
       "unavailabilityMatchday": null,
